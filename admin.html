@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - Undangan Digital</title>
+    <!-- Menghubungkan ke file CSS eksternal yang sama -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body class="admin-body">
+
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1 class="admin-title">Dashboard RSVP Admin</h1>
+            <button class="btn-clear" id="btn-reset-admin">Reset / Hapus Semua Data</button>
+        </header>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Tamu</th>
+                    <th>Status Kehadiran</th>
+                    <th>Ucapan & Doa Restu</th>
+                    <th>Waktu Kirim</th>
+                </tr>
+            </thead>
+            <tbody id="tabel-rsvp">
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- SAMPUL BAGIAN  -->
+    <header class="hero">
+        <div class="hero-content">
+            <p class="sub-title">The Wedding of</p>
+            <h1 class="couple-names">Romeo & Juliet</h1>
+            <p class="wedding-date">25 Desember 2026</p>
+            <a href="#acara" class="btn">Buka Undangan</a>
+        </div>
+    </header>
+
+    <!-- COUNTING AREA -->
+    <section class="mempelai" id="mempelai">
+        <h2>Menghitung Hari Bahagia</h2>
+        <div class="countdown-container">
+            <div class="time-box"><span id="days">00</span><p>Hari</p></div>
+            <div class="time-box"><span id="hours">00</span><p>Jam</p></div>
+            <div class="time-box"><span id="minutes">00</span><p>Menit</p></div>
+            <div class="time-box"><span id="seconds">00</span><p>Detik</p></div>
+        </div>
+    </section>
+
+    <!-- BAGIAN ACARA -->
+    <section class="acara" id="acara">
+        <h2>Info Acara</h2>
+        <div class="acara-grid">
+            <div class="card">
+                <h3>Akad Nikah</h3>
+                <p><strong>Waktu:</strong> 09.00 WIB - Selesai</p>
+                <p><strong>Tempat:</strong> Masjid Agung Kota</p>
+                <p>Jl. Pahlawan No. 123</p>
+            </div>
+            <div class="card">
+                <h3>Resepsi</h3>
+                <p><strong>Waktu:</strong> 11.00 WIB - 14.00 WIB</p>
+                <p><strong>Tempat:</strong> Gedung Serbaguna</p>
+                <p>Jl. Pahlawan No. 125</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREA CREATE DATABASE -->
+    <section class="rsvp" id="rsvp">
+        <h2>Konfirmasi Kehadiran (RSVP)</h2>
+        <form class="rsvp-form">
+            <input type="text" placeholder="Nama Anda" required>
+            <select required>
+                <option value="">Apakah Anda akan hadir?</option>
+                <option value="hadir">Ya, Saya Hadir</option>
+                <option value="tidak">Maaf, Tidak Bisa Hadir</option>
+            </select>
+            <textarea placeholder="Ucapan & Doa Restu" rows="4" required></textarea>
+            <button type="submit" class="btn">Kirim Ucapan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Made with ❤️ for My Assignment</p> 
+        <!-- KALAU MAU GANTI COPYRIGHTNYA, GANTI SAJA TULISAN "Made with ❤️ for My Assignment" DENGAN NAMA KALIAN SENDIRI -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
